@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<title>Apply for School</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" media="screen" href="css/styles.min.css">
+
+<!-- Google Font -->
+<!-- Google Font -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+
+        <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="manifest" href="site.webmanifest">
+
+
+</head>
+
+<body>
+<div id="headerWrapper">
+	<header id="top">
+            <img src="images/architecturelogo.png" alt="logo"
+            srcset="images/architecturelogo.png 1x,
+            images/architecturelogo2x.png 2x,
+            images/architecturelogo3x.png 3x"
+            >		<span>Cool Kid University</span>
+        <a href="#navlinks">&#9776;</a>
+	</header>
+</div><!-- end header wrapper -->
+
+    
+    
+<div id="navWrapper">
+    <nav id="navlinks">
+        <a href="#top">&#10005;</a>
+        <ul>
+            <li><a href="#">Students</a></li>
+            <li><a href="#">Tuition</a></li>
+            <li class="active"><a href="#">Apply</a></li>
+            <li><a href="#">Academics</a></li>
+            <li><a href="#">Services</a></li>
+        </ul>
+    </nav>
+</div> <!-- end nav wrapper -->
+
+<div id="mainWrapper">
+    <main>
+
+        <h1>Apply for University</h1>
+        <p>Enthusiastically develop B2C bandwidth through ubiquitous technologies. Completely engage 24/7 technologies and client-centric vortals. Efficiently procrastinate highly efficient human capital without market-driven results. Efficiently initiate premium services before strategic ideas. Professionally simplify client-based experiences and standardized partnerships.
+
+Authoritatively parallel task low-risk high-yield niches without customer directed vortals. Enthusiastically grow.</p>
+            <form method="GET" action="thanks.html" class="my-form" autocomplete="on">
+                <h3>Personal Information</h3>
+                <label for="pers-fname">First Name: 
+                    <input type="text" name="fname" autocomplete="given-name" required title="First Name Here"></label>
+                <label for="pers-lname">Last Name: 
+                    <input type="text" name="lname" autocomplete="family-name" required title="Last Name Here"></label>
+                <label for="pers-email">Email: 
+                    <input type="email" name="email" autocomplete="email" required title="Your Email Please"></label>
+                <label for="pers-phone">Cell Phone: 
+                    <input type="tel" name="phone" autocomplete="tel" required title="Cell Phone Here"></label>
+                    <h4>Address:</h4>
+                <label for="address">Address:
+                    <input type="text" id="address" name="address" autocomplete="street-address" title="Street Address">
+                </label>
+                <label for="city">City:
+                    <input type="text" id="city" name="city" autocomplete="address-level2" title="City">
+                </label>
+                <label for="state">State:
+                    <input type="text" id="state" name="state" autocomplete="address-level1" title="State">
+                </label>
+                <label for="zipcode">Zip Code:
+                    <input type="text" id="zipcode" name="zipcode" autocomplete="postal-code" title="Zip Code">
+                </label>
+                <h4>Communication Preference</h4>
+                <label for="comm-email"> 
+                    <input type="radio" id="comm-email" name="communication" value="email" autocomplete="off" title="Email">
+                    Email
+                </label>
+
+                <label for="comm-phone"> 
+                    <input type="radio" id="comm-phone" name="communication" value="phone" autocomplete="off" title="Phone Call">
+                    Phone Call
+                </label>
+
+                <label for="comm-text">
+                    <input type="radio" id="comm-text" name="communication" value="text" autocomplete="off" title="Text Message">
+                    Text Message
+                </label>
+
+                <label for="comm-mail">
+                    <input type="radio" id="comm-mail" name="communication" value="mail" autocomplete="off" title="Postal Mail">
+                    Postal Mail
+                </label>
+                <h3>Education Information</h3>
+                <label for="previous-school">Previous High School:
+                <select id="previous-school" name="previous-school" autocomplete="organization" title="Select Previous High School">
+                    <option value="" selected disabled>Select a school</option>
+                    <option value="lincoln-high">Lincoln High School</option>
+                    <option value="washington-high">Washington High School</option>
+                    <option value="jefferson-high">Jefferson High School</option>
+                    <option value="roosevelt-high">Roosevelt High School</option>
+                    <option value="central-high">Central High School</option>
+                    <option value="eastside-high">Eastside High School</option>
+                    <option value="westview-high">Westview High School</option>
+                </select>
+                </label>
+                <label for="grad-date">High School Graduation Date:
+                    <input type="date" id="grad-date" name="grad-date" autocomplete="bday" title="Select Graduation Date">
+                </label>
+                <h4>Education Completed:</h4>
+                <label for="edu-hs">
+                    <input type="checkbox" id="edu-hs" name="education" value="high-school" autocomplete="off" title="High School Diploma">
+                    High School Diploma
+                </label>
+                
+                <label for="edu-ged">
+                    <input type="checkbox" id="edu-ged" name="education" value="ged" autocomplete="off" title="GED">
+                    GED
+                </label>
+
+                <label for="edu-some-college">
+                    <input type="checkbox" id="edu-some-college" name="education" value="some-college" autocomplete="off" title="Some College">
+                    Some College
+                </label>
+
+                <label for="edu-associates">
+                    <input type="checkbox" id="edu-associates" name="education" value="associates" autocomplete="off" title="Associate’s Degree">
+                    Associate’s Degree
+                </label>
+
+                <label for="edu-bachelors">
+                    <input type="checkbox" id="edu-bachelors" name="education" value="bachelors" autocomplete="off" title="Bachelor’s Degree">
+                    Bachelor’s Degree
+                </label>
+
+                <label for="edu-masters">
+                    <input type="checkbox" id="edu-masters" name="education" value="masters" autocomplete="off" title="Master’s Degree">
+                    Master’s Degree
+                </label>
+
+                <label for="edu-doctorate">
+                    <input type="checkbox" id="edu-doctorate" name="education" value="doctorate" autocomplete="off" title="Doctorate">
+                    Doctorate
+                </label>
+                <h3>Create your Account</h3>
+                <label for="username">Username (6 or more letters):
+                    <input 
+                        type="text" id="username" name="username" minlength="5" maxlength="10" pattern="[A-Za-z]{5,10}" required autocomplete="username" title="Username must be 5–10 letters (A–Z or a–z)">
+                </label>
+                <label for="password">Password (5-9 letters or numbers):
+                    <input 
+                        type="password" id="password" name="password" minlength="5" required autocomplete="new-password" pattern="[A-Za-z0-9]{5,9}"
+                        title="Password must be at least 6 characters long">
+                </label>
+
+
+                <input type="submit" value="Apply for School">
+            </form>
+     
+
+    </main>
+</div><!-- end main wrapper -->
+    
+<div id="footerWrapper">
+    <footer>
+        <p>Copyright &copy; 2025 Samantha Stidd. All rights reserved. 
+            <a href="#">Privacy Policy</a> | <a href="#">Terms of Use</a> | <a href="#">Clients</a></p>
+    </footer>
+</div> <!-- end footer wrapper -->
+   
+</body>
+</html> 
